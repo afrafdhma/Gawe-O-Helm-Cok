@@ -1,0 +1,7 @@
+path: C:\Users\FeraGaming\Downloads\Gawe O helem cok\helmet-detection\dataset
+train: train.txt
+val: images/val
+test: images/test
+names:
+- with_helmet
+- without_helmet

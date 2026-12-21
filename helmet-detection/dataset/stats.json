@@ -1,0 +1,27 @@
+{
+  "train": {
+    "images": 419,
+    "boxes": {
+      "with_helmet": 524,
+      "without_helmet": 274
+    }
+  },
+  "val": {
+    "images": 120,
+    "boxes": {
+      "with_helmet": 161,
+      "without_helmet": 69
+    }
+  },
+  "test": {
+    "images": 60,
+    "boxes": {
+      "with_helmet": 70,
+      "without_helmet": 34
+    }
+  },
+  "audit": {
+    "ValueError": 15,
+    "duplikat_atau_serupa": 150
+  }
+}

@@ -1,0 +1,19 @@
+# Python virtual environments & caches
+helmet-detection/.venv/
+.venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Secrets & environment
+.env
+*.secret
+*.key
+
+# Large raw archive & extracted raw duplicates
+helmet-detection/raw/
+helmet-detection/runs/
+
+# OS temp
+Thumbs.db
+.DS_Store
